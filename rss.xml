@@ -6,12 +6,22 @@
     <atom:link href="https://jaisrimalani-alt.github.io/loot-era-deals/rss.xml" rel="self" type="application/rss+xml" />
     <description>24x7 automated Indian loot deals from Amazon.in and top D2C Indian brands. Follow @loot_era_deals on Telegram.</description>
     <language>en-IN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:52:30 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:07:24 GMT</lastBuildDate>
     <image>
       <url>https://jaisrimalani-alt.github.io/loot-era-deals/logo.jpg</url>
       <title>Loot-era Deals</title>
       <link>https://jaisrimalani-alt.github.io/loot-era-deals/</link>
     </image>
+    <item>
+      <title>40% OFF — Men&apos;s Analog Watch</title>
+      <link>https://www.amazon.in/dp/B008AXYWHQ?tag=looteradea0b5-21</link>
+      <guid isPermaLink="false">amz:B008AXYWHQ-2026-12-08T02:07:10.122Z</guid>
+      <pubDate>Tue, 08 Dec 2026 02:07:10 GMT</pubDate>
+      <category>Watches</category>
+      <description><![CDATA[<p><strong>Amazon.in</strong> | Watches</p><p>Deal Price: ₹9,597 (MRP ₹15,995, Save ₹6,398).</p><p><a href="https://www.amazon.in/dp/B008AXYWHQ?tag=looteradea0b5-21">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
+      <enclosure url="https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_UL960_FMwebp_QL65_.jpg" type="image/jpeg" />
+      <media:content url="https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_UL960_FMwebp_QL65_.jpg" medium="image" />
+    </item>
     <item>
       <title>49% OFF — Samsung Original Type C to C Cable - 3.28 Feet (1 Meter), Black</title>
       <link>https://www.amazon.in/dp/B008FWZ5MS?tag=looteradea0b5-21</link>
@@ -301,16 +311,6 @@
       <description><![CDATA[<p><strong>Amazon.in</strong> | Beauty &amp; Grooming</p><p>Deal Price: ₹199 (MRP ₹599, Save ₹400).</p><p><a href="https://www.amazon.in/dp/B0GF35DC47?tag=looteradea0b5-21">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
       <enclosure url="https://m.media-amazon.com/images/I/61DHwU4YVoL._AC_UL960_FMwebp_QL65_.jpg" type="image/jpeg" />
       <media:content url="https://m.media-amazon.com/images/I/61DHwU4YVoL._AC_UL960_FMwebp_QL65_.jpg" medium="image" />
-    </item>
-    <item>
-      <title>78% OFF — Zebronics USB Extension Cable, 1.5 Meter Length, 480Mbps Data Transfer, Full Copper Core, Nickel-Plated Connectors, Durable Build,</title>
-      <link>https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21</link>
-      <guid isPermaLink="false">amz:B0GDG2JFDK-2026-12-06T20:06:59.518Z</guid>
-      <pubDate>Sun, 06 Dec 2026 20:06:59 GMT</pubDate>
-      <category>Computers &amp; Accessories</category>
-      <description><![CDATA[<p><strong>Amazon.in</strong> | Computers &amp; Accessories</p><p>Deal Price: ₹129 (MRP ₹599, Save ₹470).</p><p><a href="https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
-      <enclosure url="https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg" type="image/jpeg" />
-      <media:content url="https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg" medium="image" />
     </item>
   </channel>
 </rss>
