@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2026-12-10T03:52:37.635Z",
+  "updatedAt": "2026-12-10T04:07:38.528Z",
   "count": 80,
   "deals": [
+    {
+      "id": "amz:B0987SS1G2",
+      "type": "amazon",
+      "source": "Amazon.in",
+      "categoryName": "Shoes & Bags",
+      "title": "Bata Men's Lace-up Formal Shoes",
+      "description": "",
+      "dealPrice": 604,
+      "mrp": 1199,
+      "savings": 595,
+      "discountPct": 50,
+      "rating": null,
+      "reviewCount": "8,977",
+      "couponCode": "",
+      "validTill": "",
+      "imageUrl": "https://m.media-amazon.com/images/I/7156HUlSOmL._SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.in/dp/B0987SS1G2?tag=looteradea0b5-21",
+      "postedAt": "2026-12-10T04:07:19.491Z"
+    },
     {
       "id": "amz:B0GHXWGJFS",
       "type": "amazon",
@@ -1502,25 +1521,6 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71FNoF-RlSL._AC_UY654_FMwebp_QL65_.jpg",
       "affiliateUrl": "https://www.amazon.in/dp/B0FNDD3TCX?tag=looteradea0b5-21",
       "postedAt": "2026-12-07T08:52:29.163Z"
-    },
-    {
-      "id": "amz:B0924FLJDZ",
-      "type": "amazon",
-      "source": "Amazon.in",
-      "categoryName": "Shoes & Bags",
-      "title": "3pairs Shoe Insole, Reusable Soft Shoe Inserts Heel Cushion Pads",
-      "description": "",
-      "dealPrice": 288,
-      "mrp": 999,
-      "savings": 711,
-      "discountPct": 71,
-      "rating": null,
-      "reviewCount": "1,493",
-      "couponCode": "",
-      "validTill": "",
-      "imageUrl": "https://m.media-amazon.com/images/I/61VzHAaM9IL._AC_UL960_FMwebp_QL65_.jpg",
-      "affiliateUrl": "https://www.amazon.in/dp/B0924FLJDZ?tag=looteradea0b5-21",
-      "postedAt": "2026-12-07T07:22:27.371Z"
     }
   ]
 }
