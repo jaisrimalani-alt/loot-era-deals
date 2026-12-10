@@ -6,12 +6,22 @@
     <atom:link href="https://jaisrimalani-alt.github.io/loot-era-deals/rss.xml" rel="self" type="application/rss+xml" />
     <description>24x7 automated Indian loot deals from Amazon.in and top D2C Indian brands. Follow @loot_era_deals on Telegram.</description>
     <language>en-IN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:36:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:52:28 GMT</lastBuildDate>
     <image>
       <url>https://jaisrimalani-alt.github.io/loot-era-deals/logo.jpg</url>
       <title>Loot-era Deals</title>
       <link>https://jaisrimalani-alt.github.io/loot-era-deals/</link>
     </image>
+    <item>
+      <title>Unlock 25% Off + Free 72-Hour Delivery on Furniture Purchases!</title>
+      <link>https://linksredirect.com/?cid=335927&amp;source=api&amp;url=https%3A%2F%2Fwww.furlenco.com%2Fbuy</link>
+      <guid isPermaLink="false">cue:133666-2026-12-10T11:52:28.296Z</guid>
+      <pubDate>Thu, 10 Dec 2026 11:52:28 GMT</pubDate>
+      <category>Brand Offer</category>
+      <description><![CDATA[<p><strong>Furlenco</strong> | Brand Offer</p><p>Explore stunning furniture or home appliances at Furlenco. Use the coupon code for an instant 25% discount. Save up to Rs. 25000 on your order. Minimum spend of Rs. 25000 is required to avail this offer. Coupon: CITY25.</p><p><a href="https://linksredirect.com/?cid=335927&amp;source=api&amp;url=https%3A%2F%2Fwww.furlenco.com%2Fbuy">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
+      <enclosure url="https://jaisrimalani-alt.github.io/loot-era-deals/logo.jpg" type="image/jpeg" />
+      <media:content url="https://jaisrimalani-alt.github.io/loot-era-deals/logo.jpg" medium="image" />
+    </item>
     <item>
       <title>Unlock Rs. 1000 Off on Premium Boat Audio Gear</title>
       <link>https://linksredirect.com/?cid=335927&amp;source=api&amp;url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fget-extra-1000-off</link>
@@ -301,16 +311,6 @@
       <description><![CDATA[<p><strong>Amazon.in</strong> | Computers &amp; Accessories</p><p>Deal Price: ₹580 (MRP ₹2,000, Save ₹1,420).</p><p><a href="https://www.amazon.in/dp/B09VTDMRY7?tag=looteradea0b5-21">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
       <enclosure url="https://m.media-amazon.com/images/I/61egMfcDWlL._SL1385_.jpg" type="image/jpeg" />
       <media:content url="https://m.media-amazon.com/images/I/61egMfcDWlL._SL1385_.jpg" medium="image" />
-    </item>
-    <item>
-      <title>51% OFF — Watch Repair Kit for Wristwatch Repair</title>
-      <link>https://www.amazon.in/dp/B0DTJR1Z2D?tag=looteradea0b5-21</link>
-      <guid isPermaLink="false">amz:B0DTJR1Z2D-2026-12-09T21:52:35.952Z</guid>
-      <pubDate>Wed, 09 Dec 2026 21:52:35 GMT</pubDate>
-      <category>Watches</category>
-      <description><![CDATA[<p><strong>Amazon.in</strong> | Watches</p><p>Deal Price: ₹694 (MRP ₹1,421, Save ₹727).</p><p><a href="https://www.amazon.in/dp/B0DTJR1Z2D?tag=looteradea0b5-21">Grab Deal</a> | <a href="https://t.me/loot_era_deals">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>]]></description>
-      <enclosure url="https://m.media-amazon.com/images/I/717bbwjr8HL._AC_UL960_FMwebp_QL65_.jpg" type="image/jpeg" />
-      <media:content url="https://m.media-amazon.com/images/I/717bbwjr8HL._AC_UL960_FMwebp_QL65_.jpg" medium="image" />
     </item>
   </channel>
 </rss>
