@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2027-01-02T13:52:38.644Z",
+  "updatedAt": "2027-01-02T14:07:29.513Z",
   "count": 80,
   "deals": [
+    {
+      "id": "amz:B0BVNRXFHT",
+      "type": "amazon",
+      "source": "Amazon.in",
+      "categoryName": "Computers & Accessories",
+      "title": "Yubico - Security Key C NFC - Basic Compatibility - Multi-Factor authentication (MFA) Security Key and passkey, Connect via USB-C or NFC,...",
+      "description": "",
+      "dealPrice": 4550,
+      "mrp": 9990,
+      "savings": 5440,
+      "discountPct": 54,
+      "rating": null,
+      "reviewCount": "3,279",
+      "couponCode": "",
+      "validTill": "",
+      "imageUrl": "https://m.media-amazon.com/images/I/41DkFsG8yEL._AC_UL960_FMwebp_QL65_.jpg",
+      "affiliateUrl": "https://www.amazon.in/dp/B0BVNRXFHT?tag=looteradea0b5-21",
+      "postedAt": "2027-01-02T14:07:17.247Z"
+    },
     {
       "id": "amz:B0GDTWPHJX",
       "type": "amazon",
@@ -1502,25 +1521,6 @@
       "imageUrl": "",
       "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fhotels%2F",
       "postedAt": "2026-12-30T10:52:46.497Z"
-    },
-    {
-      "id": "cue:134608",
-      "type": "cuelinks",
-      "source": "Libas",
-      "categoryName": "Brand Offer",
-      "title": "Libas Winter Wonderland | 50-70% Off Plus Extra Rs. 200 Off!",
-      "description": "Enjoy 50-70% off on stylish ethnic fashion. Receive Rs. 200 off on orders over Rs. 2899. Explore stunning range of sarees and suit sets. Buy now.",
-      "dealPrice": null,
-      "mrp": null,
-      "savings": null,
-      "discountPct": null,
-      "rating": null,
-      "reviewCount": "",
-      "couponCode": "SALE200",
-      "validTill": "",
-      "imageUrl": "",
-      "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b34c9815ee873eaf280e0e7%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261230cl94qsmpun8s%26utm_term%3D6b34c9815ee873eaf280e0e7",
-      "postedAt": "2026-12-30T10:37:41.486Z"
     }
   ]
 }
