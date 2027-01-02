@@ -1,7 +1,26 @@
 {
-  "updatedAt": "2027-01-02T12:52:53.217Z",
+  "updatedAt": "2027-01-02T13:07:35.897Z",
   "count": 80,
   "deals": [
+    {
+      "id": "amz:B0GDTWPHJX",
+      "type": "amazon",
+      "source": "Amazon.in",
+      "categoryName": "Beauty & Grooming",
+      "title": "DERMATOUCH Kojic Acid Ceramide SPF 50 PA+++ Natural Lip Balm - 5g | Moisturizing • Sun Protection • Nourishing | Reduces Pigmentation & H...",
+      "description": "",
+      "dealPrice": 149,
+      "mrp": 249,
+      "savings": 100,
+      "discountPct": 40,
+      "rating": null,
+      "reviewCount": "655",
+      "couponCode": "",
+      "validTill": "",
+      "imageUrl": "https://m.media-amazon.com/images/I/51c9rj-KZLL._AC_UL960_FMwebp_QL65_.jpg",
+      "affiliateUrl": "https://www.amazon.in/dp/B0GDTWPHJX?tag=looteradea0b5-21",
+      "postedAt": "2027-01-02T13:07:21.416Z"
+    },
     {
       "id": "amz:B0GVYTHS94",
       "type": "amazon",
@@ -1502,25 +1521,6 @@
       "imageUrl": "",
       "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b34c9815ee873eaf280e0e7%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261230cl94qsmpun8s%26utm_term%3D6b34c9815ee873eaf280e0e7",
       "postedAt": "2026-12-30T10:37:41.486Z"
-    },
-    {
-      "id": "cue:134617",
-      "type": "cuelinks",
-      "source": "MakeMyTrip (Hotels)",
-      "categoryName": "Brand Offer",
-      "title": "Weekend Getaway Bonanza: Up to 30% Off Hotels + Extra SBI Card Rewards",
-      "description": "Take advantage of up to 30% off on your next hotel reservation. Extra rewards await with our SBI Debit Card exclusive offer. Craft your perfect escape at fantastic prices. Limited-time opportunity—seize the moment and bo",
-      "dealPrice": null,
-      "mrp": null,
-      "savings": null,
-      "discountPct": null,
-      "rating": null,
-      "reviewCount": "",
-      "couponCode": "MMTESCAPE",
-      "validTill": "",
-      "imageUrl": "",
-      "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Fescape-recharge-long-weekend-sale-161226.html%3F_uCurrency%3DINR",
-      "postedAt": "2026-12-30T10:22:45.017Z"
     }
   ]
 }
